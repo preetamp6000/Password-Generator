@@ -17,7 +17,7 @@ You can also copy the generated password to your clipboard with a single click.
 ## 📸 Project Preview  
 
 ### 🖼️ Home Page  
-![Home Page](images/1.)  
+![Home Page](images/1.png)  
 
 ### 🖼️ Password Generated  
 ![Password Generated](images/2.png)  
